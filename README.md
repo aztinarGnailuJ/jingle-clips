@@ -2,7 +2,7 @@
 
 ![Jingle Clips cover](images/cover.png)
 
-One headband, 43 clip-on toppers and 10 ready-made looks, from the *Parcel Center Elf* to the *Reindeer*. Everything prints **flat**. Every multi-colour plate uses **at most 4 colours**, all switched **by layer height**, so a plate needs only 1–3 filament changes. Toppers clip onto pegs on the headband. You can swap them whenever you like and wear a different look every day of Advent.
+One headband, 44 clip-on toppers and 10 ready-made looks, from the *Parcel Center Elf* to the *Reindeer*. Everything prints **flat**. Every multi-colour plate uses **at most 4 colours**, all switched **by layer height**, so a plate needs only 1–3 filament changes. Toppers clip onto pegs on the headband. You can swap them whenever you like and wear a different look every day of Advent.
 
 **Configurator:** [`docs/index.html`](docs/index.html). Every look and every single topper has a preview (hover a topper thumbnail to enlarge it). Pick looks or single toppers and download one ready-to-slice Bambu Studio 3MF with all plates. It also has a headband generator where you place the pegs yourself, plus the fit calibration plate. Once GitHub Pages is enabled, it runs at `https://<user>.github.io/<repo>/`.
 
@@ -80,7 +80,7 @@ In Bambu Studio, map those 2–4 filaments to your AMS slots before slicing a pl
 | Group | Palette (base first) | Toppers |
 |---|---|---|
 | A | Green · Red · White · Gold | Christmas tree, Holly, Elf hat, Sign NICE, Advent door 24 |
-| B | Red · White · Black · Gold | Candy cane, Christmas stocking, Cocoa mug, Sign NAUGHTY, Fragile, Boots in chimney, Candle, Gift box |
+| B | Red · White · Black · Gold | Candy cane, Christmas stocking, Cocoa mug, Sign NAUGHTY, Fragile, Boots in chimney, Candle, Gift box, Nutcracker |
 | C | Brown · White · Red · Green | Gingerbread house, Reindeer head, Antler left/right, Checklist |
 | D | Kraft · Red · Black · Yellow | Parcel stack, Conveyor belt, Pneumatic tube, Delivery drone, Forklift, Sleigh, Arrow UP (upside down), Scanner, Wish list, Banner, Delivery reindeer |
 | E | White · Black · Red · Orange | Snowman, Magnet snowflake (hangs) |
