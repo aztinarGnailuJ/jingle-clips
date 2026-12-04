@@ -2,7 +2,7 @@
 
 ![Jingle Clips cover](images/cover.png)
 
-One headband, 44 clip-on toppers and 10 ready-made looks, from the *Parcel Center Elf* to the *Reindeer*. Everything prints **flat**. Every multi-colour plate uses **at most 4 colours**, all switched **by layer height**, so a plate needs only 1–3 filament changes. Toppers clip onto pegs on the headband. You can swap them whenever you like and wear a different look every day of Advent.
+One headband, 45 clip-on toppers and 10 ready-made looks, from the *Parcel Center Elf* to the *Reindeer*. Everything prints **flat**. Every multi-colour plate uses **at most 4 colours**, all switched **by layer height**, so a plate needs only 1–3 filament changes. Toppers clip onto pegs on the headband. You can swap them whenever you like and wear a different look every day of Advent.
 
 **Configurator:** [`docs/index.html`](docs/index.html). Every look and every single topper has a preview (hover a topper thumbnail to enlarge it). Pick looks or single toppers and download one ready-to-slice Bambu Studio 3MF with all plates. It also has a headband generator where you place the pegs yourself, plus the fit calibration plate. Once GitHub Pages is enabled, it runs at `https://<user>.github.io/<repo>/`.
 
@@ -41,7 +41,7 @@ One headband, 44 clip-on toppers and 10 ready-made looks, from the *Parcel Cente
 | 06 | Winter Forest | Christmas tree, Snowman, Star |
 | 07 | Mistletoe | Mistletoe rod (string), Holly, Elf ears |
 | 08 | Jingle Bell Elf | Elf ears with hole + bell earrings, Elf hat, Bell, Star |
-| 09 | Holiday Garland | Garland arch posts, XMAS garland (string), Elf ears |
+| 09 | Holiday Garland | Garland arch posts left + right (on the 45° pegs), XMAS garland (string), Elf ears |
 | 10 | North Pole Logistics | Banner (with pegs on top for more toppers), Elf ears |
 
 > The NICE/NAUGHTY signs sit on the top centre peg only, with one clip base. The banner is glued to three pegs: the top centre one and the two at 45° (positions 2, 4 and 6, counted from the left ear). It needs the **5-peg headband** without pegs 3 and 5, which is already included in the North Pole Logistics file. The configurator switches to it automatically.
@@ -86,7 +86,7 @@ In Bambu Studio, map those 2–4 filaments to your AMS slots before slicing a pl
 | E | White · Black · Red · Orange | Snowman, Magnet snowflake (hangs) |
 | F | Gold · Red · White · Yellow | Star, Bell, Christmas bauble (clip-on and hanging) |
 | G | Skin · Pink | Elf ears left/right, with or without hole |
-| H | Green · Red · White · Gold | Mistletoe rod, Bell earrings (hang), Garland arch posts, XMAS garland (hangs) |
+| H | Green · Red · White · Gold | Mistletoe rod, Bell earrings (hang), Garland arch post left, Garland arch post right, XMAS garland (hangs) |
 
 ## Fit calibration
 
@@ -108,7 +108,7 @@ The ready-made files use **20**. That value was tested on a Bambu P1S with PLA: 
 
 ## Topper size
 
-The configurator can print toppers at **100 %, 125 % or 150 %**. Only the footprint grows. The layer heights stay the same, so you get no extra filament changes, and the clip-base slot keeps its exact size, so your calibrated fit still works. The banner and the garland arch posts span several pegs and stay at 100 %.
+The configurator can print toppers at **100 %, 125 % or 150 %**. Only the footprint grows. The layer heights stay the same, so you get no extra filament changes, and the clip-base slot keeps its exact size, so your calibrated fit still works. The banner spans several pegs and stays at 100 %.
 
 Large toppers on neighbouring pegs can bump into each other. The configurator warns you when that happens in a selected look. The 5-peg headband leaves more room.
 
