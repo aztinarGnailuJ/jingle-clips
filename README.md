@@ -106,6 +106,12 @@ The ready-made files use **20**. That value was tested on a Bambu P1S with PLA: 
 
 **You'll also need:** superglue or epoxy, and thin string or thread for the hanging parts (about 30 cm).
 
+## Topper size
+
+The configurator can print toppers at **100 %, 125 % or 150 %**. Only the footprint grows. The layer heights stay the same, so you get no extra filament changes, and the clip-base slot keeps its exact size, so your calibrated fit still works. The banner and the garland arch posts span several pegs and stay at 100 %.
+
+Large toppers on neighbouring pegs can bump into each other. The configurator warns you when that happens in a selected look. The 5-peg headband leaves more room.
+
 ## Headband generator
 
 The configurator can build a custom headband:
