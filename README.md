@@ -2,9 +2,9 @@
 
 ![Jingle Clips cover](images/cover.png)
 
-One headband, 96 toppers and accessories and 24 ready-made looks: 10 for Christmas, from the *Parcel Center Elf* to the *Reindeer*, and 14 for New Year's Eve, from the *2027 garland* to the *Print Shop Elf*. Everything prints **flat**. Every multi-colour plate uses **at most 4 colours**, all switched **by layer height**, so a plate needs only 1–3 filament changes. Toppers clip onto pegs on the headband. You can swap them whenever you like and wear a different look every day of Advent, then keep going until New Year's.
+One headband, 157 toppers and accessories and 39 ready-made looks: 10 for Christmas, from the *Parcel Center Elf* to the *Reindeer*, and 29 for New Year's Eve, from the *2027 garland* to the *Print Shop Elf*. Everything prints **flat**. Every multi-colour plate uses **at most 4 colours**, all switched **by layer height**, so a plate needs only 1–3 filament changes. Toppers clip onto pegs on the headband. You can swap them whenever you like and wear a different look every day of Advent, then keep going until New Year's.
 
-**Configurator:** [`docs/index.html`](docs/index.html). Every look and every single topper has a preview (hover a topper thumbnail to enlarge it). Pick looks or single toppers and download one ready-to-slice Bambu Studio 3MF with all plates. It also has a headband generator where you place the pegs yourself, plus the fit calibration plate. Once GitHub Pages is enabled, it runs at `https://<user>.github.io/<repo>/`.
+**Configurator:** [`docs/index.html`](docs/index.html). Every look and every single topper has a preview (hover a topper thumbnail to enlarge it). Filter by festivity (all, Christmas or New Year's Eve), pick looks or single toppers and download one ready-to-slice Bambu Studio 3MF with all plates. It also has a headband generator where you place the pegs yourself, plus the fit calibration plate. Once GitHub Pages is enabled, it runs at `https://<user>.github.io/<repo>/`.
 
 ---
 
@@ -27,7 +27,7 @@ One headband, 96 toppers and accessories and 24 ready-made looks: 10 for Christm
   | to 5.0 mm | colour 4 |
 - **Hanging parts** (bell earrings, the magnet snowflake and the XMAS and 2027 garlands) hang on **string** or thread from small holes.
 
-## The 24 looks
+## The 39 looks
 
 ### Christmas (01–10)
 
@@ -50,9 +50,11 @@ One headband, 96 toppers and accessories and 24 ready-made looks: 10 for Christm
 >
 > The pegs on top of the banner float slightly above the bed, so the banner is set to print with tree supports (build plate only). Keep that setting when you re-slice.
 
-### New Year's Eve (11–24)
+### New Year's Eve (11–39)
 
-![New Year's looks](images/new-years-looks.png)
+![New Year's looks 11–24](images/new-years-looks.png)
+
+![New Year's looks 25–39](images/new-years-looks-2.png)
 
 All of these use a black base, so headband and clip bases print in black. The lettering on the toppers is German.
 
@@ -72,6 +74,21 @@ All of these use a black base, so headband and clip bases print in black. The le
 | 22 | Print Shop Elf | 3D printer, Filament spool, Spaghetti fail, Elf ears |
 | 23 | Party Penguin | Party penguin, Streamers left + right (ear pegs) |
 | 24 | New Year's Cat | Tired cat with ice bag, Cat ears left + right |
+| 25 | Champagne Shower | Upside-down bottle, 2 arms (ear pegs) with hanging drops (string) |
+| 26 | Cheers Duo | For two people: 2 Champagne glasses, 2 heart halves that meet when you stand side by side |
+| 27 | Midnight Lights | Traffic light "NOCH NICHT / GLEICH / PROST" with an arrow you move |
+| 28 | New Year's Baby | Baby 2027, Old man 2026, Rattle |
+| 29 | Fondue Accident | Fondue pot "WER WAR DAS?", Fork with meat, Empty fork |
+| 30 | Tipsy Carp | Tipsy carp, Speech bubble HICKS, Coupe glass |
+| 31 | Snap Pops | Bag of snap pops, Bursts PENG and PUFF |
+| 32 | New Year's Pretzel | Pretzel with bow, 2 clovers |
+| 33 | Forecast 2027 | Dial with a spinner and four predictions |
+| 34 | Two Truths, One Lie | Number signs 1–3, Sign LÜGE |
+| 35 | Party Roles | FOTOGRAF, DJ, SEKTWART, BÖLLERBEAUFTRAGTER, FAHRER, BUFFETWÄCHTER |
+| 36 | In Bed by Ten | Nightcap sign "WECKT MICH 2028", Sleepy moon, Zzz |
+| 37 | Social Battery | Dial from "PARTY" to "BIN DANN WEG" with movable needle |
+| 38 | Countdown | Numbers 10 to 0 |
+| 39 | Lucky Pig | Lucky pig with clover, Pig ears, Horseshoe and Toadstool (ear pegs) |
 
 > **Not test-printed yet:** the New Year's parts were checked in the slicer only. They use the same clip-base slot as the Christmas toppers.
 >
@@ -80,6 +97,14 @@ All of these use a black base, so headband and clip bases print in black. The le
 > **Who Am I?:** the holder takes 51 × 38 mm sticky notes, pushed in from the top. It prints without supports.
 >
 > **Kiss-O-Meter:** push the needle onto the pin, then glue the cap to the top of the pin only, so the needle can still turn.
+>
+> **Forecast 2027 and Social Battery:** glue the cap to the top of the pin only, as on the Kiss-O-Meter. The Forecast spinner has a looser hole so that it spins freely.
+>
+> **Midnight Lights:** push the arrow onto one of the three square pins. Don't glue it.
+>
+> **Cheers Duo:** needs two headbands. The left half goes on the ear peg on the right (seen from the front), the right half on the partner's opposite ear peg.
+>
+> **Champagne Shower:** hang each drop on a short piece of string.
 >
 > **Ring Toss:** the pole sits on the three top pegs (positions 3, 4 and 5) with three clip bases, so it needs the standard 7-peg headband. Push the bases onto the pegs first, then glue the pole on, so everything lines up. Throw gently, and have the wearer close their eyes or wear glasses.
 
@@ -134,6 +159,8 @@ In Bambu Studio, map those 2–4 filaments to your AMS slots before slicing a pl
 | R | Black · Orange · White · Pink | Tired cat, Cat ears left/right |
 | S | Red | Kiss-O-Meter needle + cap (no clip base) |
 
+The toppers of looks 25–39 are in the look files and in the configurator, but not in the group files yet. The configurator sorts them into the groups above and five new ones: T (Black · Red · Yellow · Green), U (Black · Skin · White · Red), V (Black · Red · White · Yellow), W (Black · Kraft · White · Red) and X (Black · Pink · Skin · Green).
+
 ## Fit calibration
 
 Printers differ, so print `00_Fit_Calibration_Plate.3mf` first (single colour, small).
@@ -154,7 +181,7 @@ The ready-made files use **20**. That value was tested on a Bambu P1S with PLA: 
 
 ## Topper size
 
-The configurator can print toppers at **100 %, 125 % or 150 %**. Only the footprint grows. The layer heights stay the same, so you get no extra filament changes, and the clip-base slot keeps its exact size, so your calibrated fit still works. The banner spans several pegs and stays at 100 %. So do the 2027 garland and its posts, the note holder, the Kiss-O-Meter dial and needle, and the ring toss parts.
+The configurator can print toppers at **100 %, 125 % or 150 %**. Only the footprint grows. The layer heights stay the same, so you get no extra filament changes, and the clip-base slot keeps its exact size, so your calibrated fit still works. The banner spans several pegs and stays at 100 %. So do the 2027 garland and its posts, the note holder, all dials and their moving parts, the traffic light, the heart halves, the drops and their arms, and the ring toss parts.
 
 Large toppers on neighbouring pegs can bump into each other. The configurator warns you when that happens in a selected look. The 5-peg headband leaves more room.
 
