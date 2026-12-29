@@ -68,7 +68,7 @@ All of these use a black base, so headband and clip bases print in black. The le
 | 16 | Resolution Bingo | 9 resolution signs, wear any three |
 | 17 | Who Am I? | Note holder, 2 question marks |
 | 18 | Kiss-O-Meter | Dial with movable needle, 2 hearts |
-| 19 | Ring Toss | Pole, 3 rings (1, 2 and 3 points) |
+| 19 | Ring Toss | Pole (on the three top pegs), 3 rings (1, 2 and 3 points) |
 | 20 | Loading 2027 | Loading bar "2027 WIRD GELADEN … 99 %" |
 | 21 | Low Battery | Battery 2026 (1 %), Lightning bolt, Battery 2027 (100 %) |
 | 22 | Print Shop Elf | 3D printer, Filament spool, Spaghetti fail, Elf ears |
@@ -106,7 +106,7 @@ All of these use a black base, so headband and clip bases print in black. The le
 >
 > **Champagne Shower:** hang each drop on a short piece of string.
 >
-> **Ring Toss:** the pole hangs on a single clip base. Glue it well, throw gently, and have the wearer close their eyes or wear glasses.
+> **Ring Toss:** the pole sits on the three top pegs (positions 3, 4 and 5) with three clip bases, so it needs the standard 7-peg headband. Push the bases onto the pegs first, then glue the pole on, so everything lines up. Throw gently, and have the wearer close their eyes or wear glasses.
 
 ## Print files
 
@@ -196,7 +196,7 @@ The configurator can build a custom headband:
 - Click on the band to add a peg.
 - Set its position along the edge, its direction (perpendicular, straight up, sideways or a custom angle up to ±40°) and an optional pedestal. You can also mirror it to the other side.
 - Each peg gets the same flat pad as on the standard band, so every single topper fits.
-- The NICE/NAUGHTY signs need the top centre peg (0 mm). The banner needs the top centre peg and both 45° pegs, and no pegs at −20 / +20 mm.
+- The NICE/NAUGHTY signs need the top centre peg (0 mm). The banner needs the top centre peg and both 45° pegs, and no pegs at −20 / +20 mm. The ring toss pole needs all three top pegs (−20, 0 and +20 mm).
 
 ## Repository layout
 
